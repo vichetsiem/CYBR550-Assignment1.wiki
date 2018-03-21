@@ -23,9 +23,14 @@ b. Print the message “ABORT” in case an error occurs. Two examples of errone
 situations are: (i) the digest of the file the client receives differs from the digest sent
 by the server; (ii) the client or server receives an unexpected packet.
 
-Example of Switch Case with Break in For Loop
+**Example of Switch Case with Break in For Loop**
+
 http://www.golangprograms.com/golang-package-examples/example-of-switch-case-with-break-in-for-loop.html
 
-Go by Example: Command-Line Arguments
+**Go by Example: Command-Line Arguments**
+
 https://gobyexample.com/command-line-arguments
+
+**Implementing UDP vs TCP in Golang**
+http://www.minaandrawos.com/2016/05/14/udp-vs-tcp-in-golang/
 
